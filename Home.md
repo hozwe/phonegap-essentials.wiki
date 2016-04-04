@@ -15,7 +15,6 @@
   - [Plugins](plugins)
   - [Project Hooks](hooks)
   - [Debugging an App](debugging)
-1. [Exercises](exercises)
 
 ## Your Tour Guide
 
