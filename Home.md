@@ -10,7 +10,6 @@
   - [PhoneGap Developer App](phonegap-developer-app)
   - [PhoneGap Desktop App](phonegap-desktop-app)
   - [PhoneGap Build](phonegap-build)
-  - [PhoneGap Enterprise](https://github.com/Adobe-Marketing-Cloud-Apps/summit-developer-lab/tree/master/lessons)
 1. [Extending the App](extending-the-app)
   - [Plugins](plugins)
   - [Project Hooks](hooks)
