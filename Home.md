@@ -23,4 +23,4 @@ __Josue Bustos__ ([@hozwe](http://twitter.com/hozwe))
 
 - Mobile Software Developer.
 - Apache Cordova plugin contributor.
-- Located in Vancouver, Canada.
+- Apache Cordova, Swift, Couchbase Server/Mobile, Node.Js, Ubuntu, Samsung ARTIK.
